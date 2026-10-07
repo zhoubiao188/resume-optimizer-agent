@@ -1,0 +1,44 @@
+{
+  "name": "resume-optimizer-agent",
+  "version": "1.0.0",
+  "description": "程序员简历优化 Agent - MCP server: 导入 md/pdf/docx, 完整性分析+补充清单, AI 润色, 导出 md/pdf/docx. Programmer resume optimizer agent.",
+  "main": "src/server.mjs",
+  "directories": {
+    "doc": "docs",
+    "example": "examples"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node test/run.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "resume",
+    "agent",
+    "cursor",
+    "zcode",
+    "deepseek",
+    "pdf",
+    "docx"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "docx": "^9.9.0",
+    "fontkit": "^2.0.4",
+    "mammoth": "^1.13.0",
+    "markdown-it": "^15.0.2",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.20.2",
+    "turndown": "^7.2.4",
+    "zod": "^4.6.5"
+  },
+  "bin": {
+    "resume-optimizer-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

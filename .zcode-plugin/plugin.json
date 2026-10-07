@@ -1,0 +1,8 @@
+{
+  "name": "resume-optimizer-agent",
+  "version": "1.0.0",
+  "description": "程序员简历优化 Agent: 导入 md/pdf/docx, 完整度分析+真实信息补充清单, AI 润色(STAR/量化/JD 关键词对齐, 不编造经历), 导出 md/pdf/docx。",
+  "author": { "name": "zhoubiao188" },
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
